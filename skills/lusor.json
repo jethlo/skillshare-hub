@@ -1,0 +1,62 @@
+[
+  {
+    "name": "lusor",
+    "description": "Control real iPhone and Android phones through Lusor MCP tools for app data scraping, video search, crawling, interactive screen automation, and phone tasks",
+    "source": "lusor-ai/lusor/plugins/lusor/skills/lusor",
+    "tags": [
+      "mobile",
+      "automation",
+      "mcp"
+    ]
+  },
+  {
+    "name": "lusor-airbnb-stay-finder",
+    "description": "Search Airbnb on a real phone by destination, dates, guests, and nightly price cap, separating multi-night totals from per-night rates in structured JSON",
+    "source": "lusor-ai/lusor/kits/airbnb-stay-finder",
+    "tags": [
+      "mobile",
+      "travel",
+      "scraping"
+    ]
+  },
+  {
+    "name": "lusor-amazon-price-compare",
+    "description": "Compare Amazon Buy Box price, list price, rating, and New or Used seller offers in the mobile shopping app with optional regional geo-routing",
+    "source": "lusor-ai/lusor/kits/amazon-price-compare",
+    "tags": [
+      "mobile",
+      "ecommerce",
+      "scraping"
+    ]
+  },
+  {
+    "name": "lusor-authenticated-purchase",
+    "description": "Sign in and reach checkout in a mobile shopping app using Vault secrets that never reach the model, pausing at a strict human approval gate before purchase",
+    "source": "lusor-ai/lusor/kits/authenticated-purchase",
+    "tags": [
+      "mobile",
+      "ecommerce",
+      "automation"
+    ]
+  },
+  {
+    "name": "lusor-mobile-qa-checkout",
+    "description": "Run an end-to-end mobile checkout QA flow using deterministic snapshot ref taps with stale-ref recovery and AI agent fallback on unexpected screens",
+    "source": "lusor-ai/lusor/kits/mobile-qa-checkout",
+    "tags": [
+      "mobile",
+      "qa",
+      "testing"
+    ]
+  },
+  {
+    "name": "lusor-tiktok-video-research",
+    "description": "Search TikTok on a real phone, watch matching videos while skipping sponsored posts, and return structured creator, engagement, and takeaway JSON",
+    "source": "lusor-ai/lusor/kits/tiktok-video-research",
+    "tags": [
+      "mobile",
+      "video",
+      "research"
+    ]
+  }
+]
